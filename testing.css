@@ -1,0 +1,29 @@
+
+
+div
+{
+    background-color: rgb(142, 247, 180);
+    padding: 50px;
+    display: flex;
+    gap: 3px;
+    flex-direction: column;
+    width: 400px;
+    height: 400px;
+    justify-content: center;
+    align-items: center;
+    
+   
+}
+
+hr{
+    background-color:red; 
+    height: 5px;
+    display: flex;
+ 
+}
+.one{
+    background-color: black;
+    display: flex;
+    width: 200px;
+    height: 200px;
+}
